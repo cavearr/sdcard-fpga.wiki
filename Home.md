@@ -23,3 +23,11 @@ https://naylampmechatronics.com/blog/38_Tutorial-Arduino-y-memoria-SD-y-micro-SD
 https://stackoverflow.com/questions/2365897/initializing-sd-card-in-spi-issues
 https://electronics.stackexchange.com/questions/400661/need-help-with-sd-card-initialization-clk-syncronization
 
+### FileSystem
+
+http://elm-chan.org/fsw/ff/00index_e.html
+
+
+### FileFormats
+
+http://elm-chan.org/fsw/tjpgd/00index.html
